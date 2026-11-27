@@ -1,0 +1,60 @@
+{
+  "student": "Chenxuan Xin",
+  "student_id": "26723812",
+  "original_grade_average": 87.0,
+  "updated_grade_average": 86.88,
+  "linear_regression": {
+    "coefficient": 1.97,
+    "intercept": 51.01,
+    "mse": 15.6,
+    "r2": 0.9238,
+    "study_hours": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "predicted_scores": [
+      60.86,
+      70.7,
+      80.55,
+      90.4
+    ],
+    "prediction_for_12_5_hours": 75.63
+  },
+  "pickle_vs_joblib_same_prediction": true,
+  "generated_files": {
+    "complex_data.pkl": {
+      "size_bytes": 180,
+      "sha256": "601b47421d5069d77f4b1bee0f72c34c9bddb1cd9f09fbfc05463aad6ca83f0b"
+    },
+    "fruits.pkl": {
+      "size_bytes": 54,
+      "sha256": "548b29642e6558457cf29b480786ad54a82f76721ec56483406c9813c64f9b38"
+    },
+    "ml_course_grades.pkl": {
+      "size_bytes": 222,
+      "sha256": "fcfccb300bc27e73eedaa7dfeeeb82c6646a136df57fa635b6c34e71d9a2de71"
+    },
+    "ml_course_grades_updated.pkl": {
+      "size_bytes": 253,
+      "sha256": "68dbe94b2d614874e9b01d6f4dd0eb2d16045a3f3dda6cbf9c1a74858f87a397"
+    },
+    "scores.pkl": {
+      "size_bytes": 56,
+      "sha256": "1f8c252d57f26d5052deb6b0c8e1527c7a6daf68394af1ab3a0dbb94fae6cdf3"
+    },
+    "study_hours_model.joblib": {
+      "size_bytes": 687,
+      "sha256": "f33c7e832c33de88347f66313f88aa709cd45b9a8903f5505ccc55e01af7d891"
+    },
+    "study_hours_model.pkl": {
+      "size_bytes": 499,
+      "sha256": "214b6cc1d873761ce8afa802b0b8d48cef982b47671b81d5c2a40d785cddbb11"
+    },
+    "study_hours_model.png": {
+      "size_bytes": 54823,
+      "sha256": "2d01eec24bfc202a855086cf2544ffae9fe4e700a7cc381e1524891f5616a242"
+    }
+  }
+}
